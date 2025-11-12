@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/devquest2025/static/css/main.be88346e.css",
+    "main.js": "/devquest2025/static/js/main.a5690b57.js",
+    "static/js/453.0dd01b6c.chunk.js": "/devquest2025/static/js/453.0dd01b6c.chunk.js",
+    "index.html": "/devquest2025/index.html",
+    "main.be88346e.css.map": "/devquest2025/static/css/main.be88346e.css.map",
+    "main.a5690b57.js.map": "/devquest2025/static/js/main.a5690b57.js.map",
+    "453.0dd01b6c.chunk.js.map": "/devquest2025/static/js/453.0dd01b6c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.be88346e.css",
+    "static/js/main.a5690b57.js"
+  ]
+}
